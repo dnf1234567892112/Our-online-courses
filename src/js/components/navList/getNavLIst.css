@@ -1,0 +1,24 @@
+.product__list {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.list__item {
+  padding: 10px 20px;
+  color: #9a9ca5;
+  font-size: 18px;
+  font-weight: 700;
+  position: relative;
+  cursor: pointer;
+}
+.counter {
+  font-size: 10px;
+  width: 6px;
+  height: 15px;
+  position: absolute;
+  top: 0;
+  right: 4px;
+}
+.active {
+  color: #ff3f3a;
+}

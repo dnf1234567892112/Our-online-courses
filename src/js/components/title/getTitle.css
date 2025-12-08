@@ -1,0 +1,14 @@
+.sub_title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e212c;
+  margin-top: 44px;
+  margin-bottom: 8px;
+}
+.header__title {
+  font-weight: 900;
+  font-size: 46px;
+  color: #1e212c;
+  line-height: 130%;
+  margin-bottom: 85px;
+}

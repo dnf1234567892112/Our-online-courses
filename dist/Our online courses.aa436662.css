@@ -1,0 +1,147 @@
+.header {
+  text-align: center;
+}
+
+.navigation {
+  justify-content: space-between;
+  display: flex;
+}
+
+.searchBar {
+  border: 1px solid #d7dadd;
+  border-radius: 4px;
+  width: 315px;
+  height: 44px;
+  margin-left: 102px;
+  padding-left: 15px;
+}
+
+.searchBar::placeholder {
+  font-size: 14px;
+  font-weight: 400px;
+  padding-left: 16px;
+  line-height: 150%;
+}
+
+.search_icon {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  top: 14px;
+  right: 16px;
+}
+
+div {
+  position: relative;
+}
+
+.card__box {
+  max-width: 390px;
+  max-height: 438px;
+  box-shadow: 0 0 4px 1px #9a9ca566;
+}
+
+.card__img {
+  margin-bottom: 24px;
+}
+
+.card__job {
+  color: #fff;
+  background-color: #03cea4;
+  border-radius: 4px;
+  margin-top: 24px;
+  margin-left: 24px;
+  padding: 5px 10px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.card__title {
+  width: 342px;
+  margin-top: 21px;
+  margin-left: 24px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.card__section {
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+  margin-bottom: 24px;
+  margin-left: 24px;
+  display: flex;
+}
+
+.card__price {
+  color: #ff4242;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.card-price__title {
+  color: #787a89;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.main__container {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 30px;
+  width: 100%;
+  display: flex;
+}
+
+.product__list {
+  justify-content: space-between;
+  gap: 12px;
+  display: flex;
+}
+
+.list__item {
+  color: #9a9ca5;
+  cursor: pointer;
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: 700;
+  position: relative;
+}
+
+.counter {
+  width: 6px;
+  height: 15px;
+  font-size: 10px;
+  position: absolute;
+  top: 0;
+  right: 4px;
+}
+
+.active {
+  color: #ff3f3a;
+}
+
+.main {
+  margin-top: 60px;
+}
+
+.sub_title {
+  color: #1e212c;
+  margin-top: 44px;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.header__title {
+  color: #1e212c;
+  margin-bottom: 85px;
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 130%;
+}
+/*# sourceMappingURL=Our online courses.aa436662.css.map */
