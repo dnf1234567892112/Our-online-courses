@@ -756,7 +756,7 @@ function getNavigation() {
     return nav;
 }
 
-},{"./navigation.css":"g273P","../getSearchBar/getSearchBar.js":"bd5pg","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","../navList/getNavList":"7cDIk"}],"g273P":[function() {},{}],"bd5pg":[function(require,module,exports,__globalThis) {
+},{"./navigation.css":"g273P","../getSearchBar/getSearchBar.js":"bd5pg","../navList/getNavList":"7cDIk","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"g273P":[function() {},{}],"bd5pg":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "getSearchBar", ()=>getSearchBar);
@@ -787,40 +787,7 @@ function getSearchBar() {
     return div;
 }
 
-},{"./getSearchBar.css":"19JtK","fca15616bf90b1d7":"eRLMj","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","../../data/products.js":"4An0b","../../components/card/getCard.js":"arM5W"}],"19JtK":[function() {},{}],"eRLMj":[function(require,module,exports,__globalThis) {
-module.exports = module.bundle.resolve("Vector (Stroke).dd8b7b30.png") + "?" + Date.now();
-
-},{}],"jnFvT":[function(require,module,exports,__globalThis) {
-exports.interopDefault = function(a) {
-    return a && a.__esModule ? a : {
-        default: a
-    };
-};
-exports.defineInteropFlag = function(a) {
-    Object.defineProperty(a, '__esModule', {
-        value: true
-    });
-};
-exports.exportAll = function(source, dest) {
-    Object.keys(source).forEach(function(key) {
-        if (key === 'default' || key === '__esModule' || Object.prototype.hasOwnProperty.call(dest, key)) return;
-        Object.defineProperty(dest, key, {
-            enumerable: true,
-            get: function() {
-                return source[key];
-            }
-        });
-    });
-    return dest;
-};
-exports.export = function(dest, destName, get) {
-    Object.defineProperty(dest, destName, {
-        enumerable: true,
-        get: get
-    });
-};
-
-},{}],"4An0b":[function(require,module,exports,__globalThis) {
+},{"./getSearchBar.css":"19JtK","../../data/products.js":"4An0b","../../components/card/getCard.js":"arM5W","fca15616bf90b1d7":"eRLMj","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"19JtK":[function() {},{}],"4An0b":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "products", ()=>products);
@@ -917,7 +884,7 @@ const products = [
     }
 ];
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","8dd8c791d213c2c1":"hcgjr","ce7090dde05d8351":"8t784","f22d8ecfbc6088e1":"cumhi","f4b2d1f354014011":"kPAfW","8b61ca7e872f6de1":"fslgG","f95af7c3cd0cbaff":"k1K5q","13a309f3e257f515":"gQlis","5907f71b9832dfa7":"6j2pP","37684267a513bc92":"bLVZx"}],"hcgjr":[function(require,module,exports,__globalThis) {
+},{"8dd8c791d213c2c1":"hcgjr","ce7090dde05d8351":"8t784","f22d8ecfbc6088e1":"cumhi","f4b2d1f354014011":"kPAfW","8b61ca7e872f6de1":"fslgG","f95af7c3cd0cbaff":"k1K5q","13a309f3e257f515":"gQlis","5907f71b9832dfa7":"6j2pP","37684267a513bc92":"bLVZx","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"hcgjr":[function(require,module,exports,__globalThis) {
 module.exports = module.bundle.resolve("marketing.8d085012.png") + "?" + Date.now();
 
 },{}],"8t784":[function(require,module,exports,__globalThis) {
@@ -943,6 +910,36 @@ module.exports = module.bundle.resolve("HR & Recruting(girl).95c9b76b.png") + "?
 
 },{}],"bLVZx":[function(require,module,exports,__globalThis) {
 module.exports = module.bundle.resolve("desing.1944ebeb.png") + "?" + Date.now();
+
+},{}],"jnFvT":[function(require,module,exports,__globalThis) {
+exports.interopDefault = function(a) {
+    return a && a.__esModule ? a : {
+        default: a
+    };
+};
+exports.defineInteropFlag = function(a) {
+    Object.defineProperty(a, '__esModule', {
+        value: true
+    });
+};
+exports.exportAll = function(source, dest) {
+    Object.keys(source).forEach(function(key) {
+        if (key === 'default' || key === '__esModule' || Object.prototype.hasOwnProperty.call(dest, key)) return;
+        Object.defineProperty(dest, key, {
+            enumerable: true,
+            get: function() {
+                return source[key];
+            }
+        });
+    });
+    return dest;
+};
+exports.export = function(dest, destName, get) {
+    Object.defineProperty(dest, destName, {
+        enumerable: true,
+        get: get
+    });
+};
 
 },{}],"arM5W":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
@@ -982,7 +979,7 @@ function getCard(productsArr = (0, _productsJs.products)) {
     return mainContainer;
 }
 
-},{"./getCard.css":"lVEnK","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","../rondomColorFunction/rondomColor.js":"efxhE","../../data/products.js":"4An0b"}],"lVEnK":[function() {},{}],"efxhE":[function(require,module,exports,__globalThis) {
+},{"./getCard.css":"lVEnK","../rondomColorFunction/rondomColor.js":"efxhE","../../data/products.js":"4An0b","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"lVEnK":[function() {},{}],"efxhE":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "randomColor", ()=>randomColor);
@@ -991,7 +988,10 @@ function randomColor() {
     return "#" + hex.padStart(6, "0");
 }
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"7cDIk":[function(require,module,exports,__globalThis) {
+},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"eRLMj":[function(require,module,exports,__globalThis) {
+module.exports = module.bundle.resolve("Vector (Stroke).dd8b7b30.png") + "?" + Date.now();
+
+},{}],"7cDIk":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "getCardLi", ()=>getCardLi);
@@ -1060,7 +1060,7 @@ function mainSection() {
     return main;
 }
 
-},{"@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT","../card/getCard":"arM5W","./mainSection.css":"6kCGp"}],"6kCGp":[function() {},{}],"aFSu4":[function(require,module,exports,__globalThis) {
+},{"../card/getCard":"arM5W","./mainSection.css":"6kCGp","@parcel/transformer-js/src/esmodule-helpers.js":"jnFvT"}],"6kCGp":[function() {},{}],"aFSu4":[function(require,module,exports,__globalThis) {
 var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 parcelHelpers.export(exports, "getTitle", ()=>getTitle);
